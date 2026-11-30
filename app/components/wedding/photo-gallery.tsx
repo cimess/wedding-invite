@@ -27,6 +27,30 @@ export default function PhotoGallery({ paused }: { paused: boolean }) {
   const [selected, setSelected] = useState<number | null>(null);
   const viewerOpen = selected !== null;
 
+    // Silently preload upcoming photos during browser idle time so they are ready when scrolled to
+  useEffect(() => {
+    if (typeof window === "undefined" || photos.length <= 3) return;
+
+    const streamRemaining = () => {
+      // Preload the rest sequentially without blocking the main thread
+      photos.slice(3).forEach((p) => {
+        const link = document.createElement("link");
+        link.rel = "prefetch";
+        link.as = "image";
+        link.href = p.src;
+        document.head.appendChild(link);
+      });
+    };
+
+    if ("requestIdleCallback" in window) {
+      const id = (window as Window).requestIdleCallback(streamRemaining, { timeout: 3000 });
+      return () => (window as Window).cancelIdleCallback(id);
+    } else {
+      const timer = setTimeout(streamRemaining, 2000);
+      return () => clearTimeout(timer);
+    }
+  }, []);
+
   useGSAP(() => {
     if (paused || photos.length === 0) return;
     const mm = gsap.matchMedia();
@@ -167,8 +191,8 @@ export default function PhotoGallery({ paused }: { paused: boolean }) {
                   alt={photo.alt}
                   fill
                   sizes="(max-width: 600px) 100vw, (max-width: 900px) 85vw, 65vw"
-                  priority={index === 0}
-                  loading={index === 0 ? "eager" : "lazy"}
+                  priority={index <= 2}
+                  loading={index <= 2 ? "eager" : "lazy"}
                   style={{ objectPosition: photo.position }}
                 />
                 <span className="w-gallery-expand" aria-hidden="true">FULL VIEW ↗</span>

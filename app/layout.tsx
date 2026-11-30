@@ -29,10 +29,10 @@ export const metadata: Metadata = {
     siteName: "Tobore & Ebunoluwa Wedding",
     images: [
       {
-        url: "/og-preview.jpg",
+        url: "/og-preview.webp",
         width: 1200,
         height: 630,
-        type: "image/jpeg",
+        type: "image/webp",
         alt: "Tobore & Ebunoluwa Wedding Celebration",
       },
     ],
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Tobore & Ebunoluwa — Wedding Celebration",
     description: "You are warmly invited to celebrate the wedding of Tobore & Ebunoluwa on Saturday, 19 December 2026.",
-    images: ["/og-preview.jpg"],
+    images: ["/og-preview.webp"],
   },
 };
 
