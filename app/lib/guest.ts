@@ -1,13 +1,128 @@
 // lib/guests.ts
 
+export type GuestSide = "groom" | "bride";
+
 export type Guest = {
   token: string;
   name: string;
   table?: string;
   seat?: string;
+  side: GuestSide;
 };
 
-const guests: Guest[] = [
+type GuestInput = Omit<Guest, "side">;
+
+export const groomGuests: GuestInput[] = [
+  { name: "Uncle Tunde", token: "uyuteytyueye" },
+  { name: "Mummy Derin", token: "uyuyt2u32u3e" },
+  { name: "Uncle Patrick", token: "45wyuywuuyq78" },
+  { name: "Billy Yarns", token: "23shjsyus78" },
+  { name: "Biola (Ghost)", token: "123wwuyuww67" },
+  { name: "Alhaji Bishop", token: "0yheuuye54" },
+  { name: "Bishop Kagho", token: "0sjuysuyuys654" },
+  { name: "Bonky Simon", token: "09hhuywuw654" },
+  { name: "Carl Okpye (Cousin)", token: "hdhhddud7654" },
+  { name: "Charlie Porto", token: "0eeueue654" },
+  { name: "Chigozie", token: "09dddjd54" },
+  { name: "Brown Emuh", token: "0bndhdjhd654" },
+  { name: "Kelvin Emuh", token: "0dhhdhdj654" },
+  { name: "Junior Emuh", token: "fffnfjf654" },
+  { name: "Jimmy (Phone Tech)", token: "098rjjrkkx4" },
+  { name: "Iyke (Computer Village)", token: "098iiioeee7654" },
+  { name: "Deji", token: "eehhehehe7654" },
+  { name: "Daniel", token: "09heeue654" },
+  { name: "Phina Igbodo", token: "0987654" },
+  { name: "Evans", token: "hhwyw66222" },
+  { name: "Smart", token: "633u3u3ebd4255" },
+  { name: "Eskido", token: "344hhhhe" },
+  { name: "Ezioku", token: "33uwuw" },
+  { name: "Yusuf Graphics", token: "uyryy44" },
+  { name: "Honesty", token: " 33jjsjj" },
+  { name: "J Hundred", token: "uueiue" },
+  { name: "Ibrahim (Lion of Judah)", token: "uuyrryryr" },
+  { name: "Ibro (Bureau de Change)", token: "4456iwiw5" },
+  { name: "Irele", token: "445oowuwuiiuw65" },
+  { name: "Khali", token: "445juus65" },
+  { name: "Kolade Oyediran", token: "4aggsggs65" },
+  { name: "Chinedu Malay", token: "ryyryr565" },
+  { name: "Obinna", token: "4wbwwbw65" },
+  { name: "Jennifer (Mummy Jas)", token: "445jjsjs65" },
+  { name: "Mummy Angel", token: "4456uuryryr5" },
+  { name: "Mummy Breezy", token: "44563333heh5" },
+  { name: "Pelumi's Dad", token: "4456jjshss5" },
+  { name: "Melvin Breezy", token: "4hjdjd65" },
+  { name: "Nonso Gadget", token: "445sshhd5" },
+  { name: "Alonge Olumide", token: "7f2a9c4e18b305d6" },
+  { name: "Ogbu", token: "3d8e1b6a94c720f5" },
+  { name: "Onimsi", token: "9a4c7f2d61e803b1" },
+  { name: "Ugo", token: "5e1b8d3f72a946c0" },
+  { name: "Pinky", token: "2c9f4a7e85d130b6" },
+  { name: "Tosin (Bombshell)", token: "8b3d6e1a97f425c8" },
+  { name: "Azeez (Zeeko)", token: "4f7a2c9e51b836d0" },
+  { name: "Rotimi Banks Muyiwa", token: "6e1d9b4f83a720c5" },
+  { name: "Dare Oba Palace", token: "1a8c5f3e79d246b0" },
+  { name: "Seyi (Photographer)", token: "0d4e7b2a96f183c5" },
+  { name: "Deniro (Nuru)", token: "9c2f6a8d31e754b0" },
+  { name: "Shontel", token: "5b8d1e4f92a637c0" },
+  { name: "Sholape", token: "3f6a9c2e74d815b0" },
+  { name: "Emma", token: "7e2b5d8a41f963c0" },
+  { name: "Sukanmi Escalada", token: "1c9f3a6e82d475b0" },
+  { name: "Tobe (T Plush)", token: "8d4e1b7f93a265c0" },
+  { name: "Tega (Cousin)", token: "2a7c4f9e61b835d0" },
+  { name: "Tejiri (Cousin)", token: "6f1d8b3a95e247c0" },
+  { name: "Marho (Cousin)", token: "4b9e2c7f81d365a0" },
+  { name: "Tolu (Graphics Designer)", token: "0e5a8d1f73c924b6" },
+  { name: "Yomi", token: "9d3c6f2a84e175b0" },
+  { name: "Wale", token: "5a1f7e4b92d836c0" },
+  { name: "Azeez Aforevo", token: "3c8b2d6f91a475e0" },
+  { name: "Chukudi Osondu", token: "7b4e9a1d83f265c0" },
+  { name: "Oladapo Onimole", token: "1f6d3c8a92e547b0" },
+  { name: "Vicky", token: "8a2f5b9e74d136c0" },
+  { name: "Mr George", token: "4d9c1e7a83b625f0" },
+  { name: "Opodo", token: "2e7b4a9f61d835c0" },
+  { name: "Julius", token: "6c3f8d2a95e147b0" },
+  { name: "Ralpheal (Cousin)", token: "0a8e5b1f73c924d6" },
+  { name: "Emma (Fashion Designer)", token: "9f4d2c7a81e635b0" },
+  { name: "Ada", token: "5d1a8f3e92b746c0" },
+  { name: "Ibukun", token: "3b7e4c9a61d285f0" },
+  { name: "Princess Omowunmi", token: "7c2f9d1a84e365b0" },
+  { name: "Princess Ebun", token: "1e8a4b6f93d257c0" },
+  { name: "Wale Mebude (Olaw)", token: "8f3c7d2a91e546b0" },
+  { name: "Uzor (Ray Power)", token: "4a9e1b5f73d826c0" },
+  { name: "Steven", token: "2d6b8c3f94a175e0" },
+  { name: "Ibro (Bureau de Change)", token: "6a1f4e9d82c735b0" },
+  { name: "Big Charlie", token: "0c7d3b8a95f214e6" },
+  { name: "Oluchi", token: "9b5e2a7f83d461c0" },
+  { name: "Nkechi", token: "5f8c1d4a96e237b0" },
+  { name: "Mrs Alozie & Husband", token: "3a2d9f6b81c745e0" },
+  { name: "Mrs Oluwabukola", token: "7d4b1e8f93a265c0" },
+  { name: "Mummy Jas", token: "1b9f6c3a82d547e0" },
+  { name: "Bolaji", token: "8e1a4d7f95b236c0" },
+  { name: "Ogbu", token: "4c6f9b2e81d375a0" },
+  { name: "Joy POS", token: "2f3d8a5c94e167b0" },
+  { name: "Princess Omoglo", token: "6b8e1f4a92d735c0" },
+  { name: "Kc & Family", token: "0f2c7d9a83e514b6" },
+  { name: "Charlie Porto", token: "9e7a3b6f81d245c0" },
+  { name: "Tony Emuh (rozay)", token: "5c4f1d8a93e726b0" },
+  { name: "Kevin Emuh", token: "3d9b6e2f84a175c0" },
+  { name: "Olumide Ayodele", token: "7a1c5f9d82e436b0" },
+  { name: "Sholape", token: "1d7e2b8f93a645c0" },
+  { name: "Emma stylist", token: "8c5a9f3d71e264b0" },
+  { name: "Solomon", token: "4f2b7d6a95c813e0" },
+  { name: "Abel", token: "2b8d4f1e93a765c0" },
+  { name: "Wale Mebude", token: "6d1a9c5f82e374b0" },
+  { name: "Tosin (Bombshell)", token: "0b4f8e2d91c635a7" },
+  { name: "Azeez (Zeeko)", token: "9a6c1f8e73d524b0" },
+  { name: "Obums", token: "5e3d7b9a84f162c0" },
+  { name: "Daverohi Clothings", token: "3f1a6e4c92d875b0" },
+  { name: "Abbey", token: "7e9c2b5f81a436d0" },
+  { name: "Yuppy", token: "1a4d8f7b93c265e0" },
+  { name: "Kennie Hommie / Wife", token: "8b7f3e1a94d625c0" },
+  { name: "Esthee", token: "4e2c9a6f81b375d0" },
+  { name: "Mummy Bryan & Family", token: "2c5f1d8b93e746a0" },
+];
+
+export const brideGuests: GuestInput[] = [
   { name: "Alhaji Bishop", token: "a8f31c9d72b604e1" },
   { name: "Bishop Kagho", token: "d72b9e41c6038a5f" },
   { name: "Bonky Simon", token: "f19c62a8e7350d4b" },
@@ -295,6 +410,11 @@ const guests: Guest[] = [
   { token: "DiTaboV5rmyTRmPj", name: "Alhaji Ajimosho" },
 ];
 
+const guests: Guest[] = [
+  ...groomGuests.map((guest) => ({ ...guest, side: "groom" as const })),
+  ...brideGuests.map((guest) => ({ ...guest, side: "bride" as const })),
+];
+
 export function getGuestByToken(token: string): Guest | null {
   return guests.find((guest) => guest.token === token) ?? null;
 }
@@ -313,6 +433,10 @@ export function searchGuestsByName(query: string): Guest[] {
     .slice(0, 5);
 }
 
-export function getAllGuests(): Guest[] {
-  return guests;
+export function getAllGuests(side?: GuestSide): Guest[] {
+  if (!side) {
+    return guests;
+  }
+
+  return guests.filter((guest) => guest.side === side);
 }

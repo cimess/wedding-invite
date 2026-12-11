@@ -3,7 +3,7 @@ import { redirect } from "next/navigation";
 import Link from "next/link";
 import { getAllGuests } from "@/app/lib/guest";
 import { isScannerAuthenticated } from "@/app/lib/scanner.auth";
-import InvitationQR from "@/app/componet/invitation-qr";
+import InviteGuestList from "./invite-guest-list";
 
 async function InvitationContent() {
   const authenticated = await isScannerAuthenticated();
@@ -14,37 +14,7 @@ async function InvitationContent() {
 
   const guests = getAllGuests();
 
-  return (
-    <div className="space-y-6">
-      {guests.map((guest) => (
-        <section
-          key={guest.token}
-          className="rounded-3xl border border-[#d9d0be] bg-white/90 p-6 md:p-8 shadow-sm backdrop-blur-sm"
-        >
-          <div className="mb-6 flex flex-wrap items-baseline justify-between gap-2 border-b border-[#ece6d8] pb-4">
-            <div>
-              <p className="text-[10px] uppercase tracking-[0.25em] text-[#91754c] font-semibold">
-                Guest of Honour
-              </p>
-              <h2 className="mt-1 font-serif text-2xl font-semibold text-[#2c2820]">
-                {guest.name}
-              </h2>
-            </div>
-            <div className="rounded-full bg-[#f7f4ee] px-3.5 py-1 text-xs text-[#736c5f] border border-[#e2d8c3]">
-              Table: <strong className="text-[#34372f]">{guest.table || "Reserved Guest Area"}</strong>
-            </div>
-          </div>
-
-          <InvitationQR
-            token={guest.token}
-            guestName={guest.name}
-            table={guest.table}
-            seat={guest.seat}
-          />
-        </section>
-      ))}
-    </div>
-  );
+  return <InviteGuestList guests={guests} />;
 }
 
 export default function InvitationGeneratorPage() {

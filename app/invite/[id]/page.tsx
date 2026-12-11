@@ -4,6 +4,7 @@ import Link from "next/link";
 import { getGuestByToken, getAllGuests } from "@/app/lib/guest";
 import InvitationQR from "@/app/componet/invitation-qr";
 
+export const instant = false;
 export async function generateStaticParams() {
   const guests = getAllGuests();
   return guests.map((guest) => ({
@@ -216,21 +217,29 @@ export default async function InvitationPage({
           {/* VENUE & INBUILT MAP BUTTON */}
           <div className="mt-6 rounded-2xl border border-[#ece6d8] bg-[#f7f4ee] p-6 text-center">
             <span className="text-[9px] uppercase tracking-[0.2em] text-[#91754c] font-semibold">
-              VENUE LOCATION
-            </span>
-            <h3 className="mt-2 font-serif text-2xl font-semibold text-[#2c2820]">
-              {wedding.venueTitle}
-            </h3>
-            <p className="mt-1 text-xs md:text-sm text-[#736c5f] max-w-md mx-auto leading-relaxed">
-              {wedding.venueSub}
-            </p>
 
-            <span className="text-[9px] uppercase tracking-[0.2em] text-[#91754c] font-semibold">
               CHURCH VENUE LOCATION
             </span>
             <h3 className="mt-2 font-serif text-2xl font-semibold text-[#2c2820]">
-              33 Alabe Street, Isolo Lagos, Time:11am - 9am
+              Oke Igbala Ayo Spiritual Church of Christ
             </h3>
+            <h5 className="mt-2 font-serif text-xl font-semibold text-[#2c2820]">
+              Time:- 9am-11am
+            </h5>
+            <p className="mt-1 text-xs md:text-sm text-[#736c5f] max-w-md mx-auto leading-relaxed">
+              33 Alabe Street, Isolo, Lagos
+            </p>
+
+            <span className="text-[9px] uppercase tracking-[0.2em] text-[#91754c] font-semibold">
+              RECEPTION VENUE LOCATION
+            </span>
+            <h3 className="mt-2 font-serif text-2xl font-semibold text-[#2c2820]">
+
+              {wedding.venueTitle}
+            </h3>
+            <h5 className="mt-2 font-serif text-xl font-semibold text-[#2c2820]">
+              Time:- 1pm
+            </h5>
             <p className="mt-1 text-xs md:text-sm text-[#736c5f] max-w-md mx-auto leading-relaxed">
               {wedding.venueSub}
             </p>
@@ -298,7 +307,7 @@ export default async function InvitationPage({
             </Link>
           </div>
         </div>
-        
+
         {/* EXPLORE Wedding Gift BUTTON / BANNER */}
         <div className="mt-8 rounded-3xl border border-[#d9d0be] bg-white/95 p-6 md:p-8 text-center shadow-md">
           <p className="text-[10px] uppercase tracking-[0.25em] text-[#91754c] font-semibold">

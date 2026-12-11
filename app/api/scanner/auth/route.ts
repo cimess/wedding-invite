@@ -14,7 +14,7 @@ export async function POST(request: NextRequest) {
     const adminPin = process.env.SCANNER_ADMIN_PIN;
 
     if (!adminPin) {
-      console.error("SCANNER_ADMIN_PIN is not configured");
+      console.error("SCANNER_ADMIN_PIN is not configured :", adminPin);
 
       return NextResponse.json(
         {
