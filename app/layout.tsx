@@ -19,7 +19,7 @@ const greatVibes = Great_Vibes({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://toboreandebunoluwa.com"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "tobore-wedding-invite.vercel.app"),
   title: "Tobore & Ebunoluwa — Wedding Celebration",
   description: "A celebration of love & togetherness. Saturday, 19 December 2026 · The NAFOWA Hall, Lagos, Nigeria.",
   openGraph: {
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     siteName: "Tobore & Ebunoluwa Wedding",
     images: [
       {
-        url: "/og-preview.webp",
+        url: "/images/wedding-pic/hero.webp",
         width: 1200,
         height: 630,
         type: "image/webp",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Tobore & Ebunoluwa — Wedding Celebration",
     description: "You are warmly invited to celebrate the wedding of Tobore & Ebunoluwa on Saturday, 19 December 2026.",
-    images: ["/og-preview.webp"],
+    images: ["/images/wedding-pic/hero.webp"],
   },
 };
 
