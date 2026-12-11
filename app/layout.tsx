@@ -19,7 +19,7 @@ const greatVibes = Great_Vibes({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "tobore-wedding-invite.vercel.app"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://tobore-wedding-invite.vercel.app"),
   title: "Tobore & Ebunoluwa — Wedding Celebration",
   description: "A celebration of love & togetherness. Saturday, 19 December 2026 · The NAFOWA Hall, Lagos, Nigeria.",
   openGraph: {
