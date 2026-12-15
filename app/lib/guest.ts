@@ -129,7 +129,6 @@ export const groomGuests: GuestInput[] = [
 ];
 
 export const brideGuests: GuestInput[] = [
-
   { token: "uyuyuyeyuyueue", name: "Mr. Chima Emerueh", table: "A", seat: "1" },
   { token: "uyuyuyeyutuureue", name: "Mrs. Ayobami Emerueh", table: "A", seat: "2" },
   { token: "uiuieruhsjjsjsbsbs", name: "Mr. Femi Allan", table: "A", seat: "3" },
@@ -137,8 +136,8 @@ export const brideGuests: GuestInput[] = [
   { token: "uhdjjdhsjs", name: "Rev. Femi Akinnubi", table: "A", seat: "4" },
 
 
-  { token: "iiuuidiuideyuyhj44", name: "Nike Ogunlade" },
-  { token: "sususususudidiudii", name: "Sammy Ogunlade" },
+  { token: "iiuuidiuideyuyhj44", name: "Nike Oyelade" },
+  { token: "sususususudidiudii", name: "Sammy Oyelade" },
   { token: "jjssgghh", name: "Pastor Segun Olugbile" },
   { token: "wwddhhss", name: "Mrs. Kehinde Olugbile" },
   { token: "hjjhjw", name: "Mr. Muyiwa Adesina" },
@@ -190,6 +189,8 @@ export const brideGuests: GuestInput[] = [
   { token: "9JuE36iMsVMr6Dhn", name: "Adebola Alade" },
   { token: "ZFKbgfrp5tjRpH3n", name: "Onomen Ehizojie" },
   { token: "QS9y9zdnyKRRLgBW", name: "Segun Taiwo" },
+  { token: "QS9y9zdnyKRgjjdgBW", name: "Kemi Taiwo" },
+  { token: "QS9y9zdnyruurgBW", name: "Shola Ogunjobi" },
   { token: "4iRnhRhcyyCmyRhN", name: "Mummy Adesina" },
   { token: "PMvZMmz9cY84Z2EQ", name: "Mummy Oderinde" },
   { token: "9H8KpS4K3hPkMHo6", name: "Mrs. Bintu  Ogunkoya" },
@@ -351,7 +352,10 @@ export const brideGuests: GuestInput[] = [
   { token: "k4j7h1g5f9d2s6", name: "Mrs. Ogunfayo" },
   { token: "w9e3r6t2y5u8i1", name: "Mr. Ogunfayo" },
   { token: "a2s5d8f1g4h7j9", name: "Mr. Charles" },
-  { token: "a2s5d8f1443hdhhd9", name: "Muyiwa Ogunlade" }
+  { token: "a2s5d8f1443hdhhd9", name: "Muyiwa Ogunlade" },
+  { token: "a2s5d8f1g4RRh7j9", name: "Mr. Ozolua" },
+  { token: "a2s5d8f1g4hDD7j9", name: "Mrs.Ozolua" },
+  { token: "a2s5d8f1g4h7jAKKAKA9", name: "Mrs. Oyinade Sorinlola" },
 
 ];
 
