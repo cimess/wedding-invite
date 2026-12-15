@@ -143,7 +143,7 @@ export const brideGuests: GuestInput[] = [
   { token: "hjjhjw", name: "Mr. Muyiwa Adesina" },
   { token: "bhhjbdd", name: "Mrs. Lara Adesina" },
 
-
+{ token: "JDgdbdbdgd", name: "Mr.Bolaji Philips" },
   { token: "3663gdbdbdgd", name: "Mr. Tosin Amusan" },
   { token: "1263hhdddddd", name: "Mrs. Shola Amusan" },
   { token: "1255455", name: "Mr. Eddie Ntia" },
