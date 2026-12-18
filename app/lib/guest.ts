@@ -130,6 +130,10 @@ export const groomGuests: GuestInput[] = [
     { token: "ttrgfgbn4m1k6j3", name: "lerry" },
    { token: "iihgjhb8n4m1k6j3", name: "stephen" },
    { token: "uuytyuyn4m1k6j3", name: "Neyo Og" },
+    { name: "mr&mrs Lawrence ayodele", token: "33uwuhhfw" },
+    { name: "debby", token: "yoo22uw" },
+    { name: "stanley", token: "33uuu8899wuw" },
+    { name: "oby", token: "33uw88665uw" },
 ];
 
 export const brideGuests: GuestInput[] = [
